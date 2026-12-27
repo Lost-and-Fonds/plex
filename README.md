@@ -1,5 +1,11 @@
 # Stashd Plex plugin
 
+This branch targets the [maintained PHP host](https://github.com/Lost-and-Fonds/stashd-core-php).
+Its manifest and PHP SDK dependencies describe that plugin generation.
+The [current Rust host](https://github.com/Lost-and-Fonds/stashd/blob/main/docs/acquisition-v020.md)
+does not host external Broadcast plugins. Using this provider there requires
+that host support, a compatible provider port and integration proof.
+
 Plex Broadcast plugin for Stashd. It publishes eligible Vault video and
 caption assets into a rebuildable Plex-compatible layout and can test, discover,
 and refresh a configured Plex server.
